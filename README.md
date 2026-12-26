@@ -110,7 +110,7 @@ Mehdi (aiMahdiX), AI engineer. Questions, feedback and contributions are welcome
 
 - LinkedIn: http://www.linkedin.com/in/aimahdix
 - GitHub: https://github.com/aiMahdiX
-- Telegram: https://t.me/aiMahdi
+- Telegram: https://t.me/aiMahdiX
 
 ## License
 
